@@ -1,3 +1,4 @@
+
 # Fight of Two Four
 ## 프로젝트
 ### 주제 
@@ -17,11 +18,7 @@
    * 용사의 hp >= 0 이면 최대 hp 유지 
  * 은신 : 은신 버튼 클릭 시 용사의 캐릭터와 hp가 사라진다.
  * 종료 : 종료 버튼 클릭 시 종료 화면 창이 나타난다. 
-  
- 
-### 살행예시
 
 
-
-#문서 링크 
+## github 링크
  https://github.com/zcxz1432/simple_game_proj
