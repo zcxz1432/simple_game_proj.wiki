@@ -1,4 +1,4 @@
-#Fight of Two Four
+# Fight of Two Four
 ## 프로젝트
 ### 주제 
 기존의 콘솔 기반 게임을 gui 환경을 구축하여 수정
