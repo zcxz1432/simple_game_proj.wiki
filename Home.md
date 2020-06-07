@@ -5,6 +5,13 @@
 
 ## 사용법 
 ### 버튼
- 공격
+ * 공격 : 
+ * 방어 :
+ * 치유 :
+ * 은신 :
+ 
+
+
+
 #문서 링크 
  https://github.com/zcxz1432/simple_game_proj
