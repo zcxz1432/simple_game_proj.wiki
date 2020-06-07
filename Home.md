@@ -20,7 +20,6 @@
   
  
 ### 살행예시
-![](C:\Users\rndka\OneDrive\바탕 화면)
 
 
 
